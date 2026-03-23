@@ -1,3 +1,5 @@
+import { owls } from "./owl";
+
 function App() {
 
 }
