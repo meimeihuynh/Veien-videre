@@ -17,6 +17,18 @@ useEffect(() => {
   localStorage.setItem("favourites", JSON.stringify(favourites));
 }, [favourites]);
 
+const toggleFavourite = (id) => {
+  if (favourites.includes(id)) {
+    setfavourites(favourites.filter((fav) => fav !== id));
+  } else {
+    setFavourites([...favourites, id]);
+  }
+};
+
+//-----------------------------------
+//JSX
+//----------------------------------
+
   return (<div>
     <h1>Noctuae</h1>
     <ul>
@@ -31,7 +43,12 @@ useEffect(() => {
       ))}
     </ul>
   </div>)
-};
+
+<button onClick={() => toggleFavourite(owl.id)}>
+  {favourites.includes(owl.id) ? "⭐" : "☆"}
+</button>
+}
+
 
 
 export default App;
