@@ -1,9 +1,9 @@
 :root {
-  --text: #6b6375;
+  --text: #565558;
   --text-h: #6b5d8f;
-  --bg: #fff;
+  --bg: #ff0000;
   --border: #e5e4e7;
-  --code-bg: #f4f3ec;
+  --code-bg: #c3a900;
   --accent: hsl(0, 0%, 100%);
   --accent-bg: rgba(170, 59, 255, 0.1);
   --accent-border: rgba(170, 59, 255, 0.5);
@@ -25,6 +25,8 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  
+
   @media (max-width: 1024px) {
     font-size: 16px;
   }
@@ -33,7 +35,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
-    --text-h: #f3f4f6;
+    --text-h: #585655;
     --bg: #f0f3ff;
     --border: #2e303a;
     --code-bg: #1f2028;
