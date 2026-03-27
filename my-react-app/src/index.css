@@ -1,8 +1,8 @@
 :root {
   --text: #565558;
   --text-h: #6b5d8f;
-  --bg: #ff0000;
-  --border: #e5e4e7;
+  --bg: #ffffff;
+  --border: #ffffff;
   --code-bg: #c3a900;
   --accent: hsl(0, 0%, 100%);
   --accent-bg: rgba(170, 59, 255, 0.1);
@@ -37,7 +37,7 @@
     --text: #9ca3af;
     --text-h: #585655;
     --bg: #f0f3ff;
-    --border: #2e303a;
+    --border: #c0c0c0;
     --code-bg: #1f2028;
     --accent: #c084fc;
     --accent-bg: rgba(184, 175, 193, 0.15);
