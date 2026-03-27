@@ -26,6 +26,7 @@ function App() {
     }
   };
 
+
   //--------------------------------
   //Quiz
   //--------------------------------
@@ -33,14 +34,21 @@ function App() {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const question = questions[currentQuestion];
 
-  function Displaywin () {
+  const handleAnswerClick = (option) => {
+    if (option === question.correctAnswer) {
+      console.log("Correct Answer!");
+    } else {
+      console.log("Wrong Answer!");
+    }
+  
+    setCurrentQuestion(currentQuestion + 1)};
+
+    function Displaywin () {
     if (currentQuestion >= questions.length) {
       return <h2>Congratulations! You've completed the quiz!</h2>;
     }
+    return null;
   }
-  
-
-
 
   //-----------------------------------
   //JSX
@@ -65,19 +73,19 @@ function App() {
 
     <h1>Quiz</h1>
     <div className="quiz-container">
-      <h2>{questions.questions[currentQuestion]}</h2>
+      <h2>{question.questions}</h2>
       <ul>
-        {questions.options[currentQuestion].map((options) => (
-          <button key={options}>{options}</button>
+        {question.options.map((option) => (
+          <button key={option} onClick={() => handleAnswerClick(option)}>
+            {option}
+          </button>
         ))}
-        <button onClick={() => setCurrentQuestion(currentQuestion + 1)}>Next Question
-        </button>
       </ul>
     </div>
 
     <Displaywin />
   </div>);
-}
+
 
 
 
